@@ -1,0 +1,6 @@
+{
+  "name": "Intelligent Road-Safety and Accident-Risk Warning System",
+  "description": "Dual-portal road safety, Google Maps hazard navigation, AI complaint verification, smart SOS response, and police traffic management prototype.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
